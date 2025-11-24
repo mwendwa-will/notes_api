@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+redis
+pydantic
+pydantic-settings
+psycopg2-binary
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
+celery
+weasyprint
+email-validator
+httpx
+pytest
+pytest-asyncio
+python-multipart
